@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيد ميلاد أغلى الناس ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+            min-height: 100vh;
+            user-select: none;
+        }
+
+        .heart {
+            position: fixed;
+            top: -20px;
+            color: #ff4d6d;
+            font-size: 20px;
+            user-select: none;
+            z-index: 999;
+            pointer-events: none;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(105vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .header-section {
+            padding: 50px 20px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(5px);
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .gallery {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 15px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.3);
+            margin-bottom: 35px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .card img { 
+            width: 100%; 
+            display: block; 
+            max-height: 450px;
+            object-fit: cover;
+        }
+
+        .card-text {
+            padding: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            background: rgba(255, 77, 109, 0.8);
+        }
+
+        .btn-main {
+            background: #ff4d6d;
+            color: white;
+            border: 2px solid white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 20px 0 60px 0;
+            font-family: 'Cairo';
+            box-shadow: 0 5px 20px rgba(255, 77, 109, 0.4);
+            transition: 0.3s;
+        }
+
+        #final-message {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(255, 175, 189, 0.98);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 40px 20px;
+        }
+
+        .msg-content {
+            max-width: 600px;
+            margin: auto;
+            line-height: 2;
+            font-size: 19px;
+            text-align: center;
+            color: #fff;
+            white-space: pre-line;
+        }
+
+        .tiktok-btn {
+            background: #fff;
+            color: #ff4d6d;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 25px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body onclick="playMusic()" ontouchstart="playMusic()">
+
+    <audio id="audioPlayer" loop>
+        <source src="bgMusic.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="header-section">
+        <h1>كل سنة وأنت طيب يا حبيب قلبي ❤️</h1>
+        <p>وكل لحظه وانا معاك♥♥♥♥♥</p>
+    </div>
+
+    <div class="gallery">
+        <div class="card">
+            <img src="pic1.jpg">
+            <div class="card-text">كل سنه وانت معايا👩‍❤️‍👨</div>
+        </div>
+
+        <div class="card">
+            <img src="pic2.jpg">
+            <div class="card-text">يارب يوفقك ويحققلك احلامك يا حبيبي♥</div>
+        </div>
+
+        <div class="card">
+            <img src="pic3.jpg">
+            <div class="card-text">يارب اشوفك مبسوط دايما في حياتك</div>
+        </div>
+
+        <div class="card">
+            <img src="pic4.jpg">
+            <div class="card-text">كل سنه وانت طيب♥♥</div>
+        </div>
+
+        <button class="btn-main" onclick="showMsg()">دوسي هنا وشوفي رسالتي ليك ❤️</button>
+    </div>
+
+    <div id="final-message">
+        <div class="msg-content">
+كل سنه وانت طيب يا حبيبي 🤎 كل سنه وانت معايا ❤️🥺
+كل سنه وانت دنيتي ❤️🥺 كل سنه وانت سر سعادتي وافرحه 🙈❤️
+كل سنه وانت منور حياتي كلها ❤️ كل سنه وانا قاعده علي قلبك 🤭❤️😂
+كل سنه وانت جنبي ومعايا 🫂🥺 كل سنه وانت احلو وبحبك كل سنه وانا جنبك ومعاك
+وفي ضهرك كل سنه وانت حبيبي واهلي وناسي ودنيتي وصاحبي واخويا ابويا كل حاجه ليا
+معرفش اقول ايه ❤️😌 ومصداعك علطول 😂🤭🥺❤️ وربنا يسعد قلبك ويخليك ليا ويكتبلك من كل فرح ونصيب ❤️🙏 ويجعلها سنه احلي من السنين اللي فاتت 🤎🙏
+وا عوزه اقولك حاجه تاني ❤️🥺
+انت عوض ربنا ليا ❤️🥺
+وانت اللي مهما اتكلمت عنك مافيش كلام هيوصفك 🌚
+وربنا يخليك ليا وميحرمنيش منك ابدا يا عمري ويسعدك ويفرحك دايما يا حبيبي ❤️😍🥺😍
+بحبك يا (حبيبي) ❤️
+
+            <a href="https://vt.tiktok.com/ZSmnbtTjC/" class="tiktok-btn">دوسي هنا ❤️</a>
+        </div>
+    </div>
+
+    <script>
+        var isMusicPlaying = false;
+
+        function playMusic() {
+            var audio = document.getElementById("audioPlayer");
+            if (!isMusicPlaying) {
+                audio.play().then(function() {
+                    isMusicPlaying = true;
+                }).catch(function(error) {
+                    console.log("الفشل في تشغيل الصوت: ", error);
+                });
+            }
+        }
+
+        function showMsg() {
+            document.getElementById("final-message").style.display = "block";
+            window.scrollTo(0, 0);
+        }
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            const hearts = ['❤️', '💖', '💗', '💕'];
+            heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+            
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            heart.style.opacity = Math.random() * 0.5 + 0.5;
+            heart.style.fontSize = Math.random() * 15 + 10 + 'px';
+            
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        setInterval(createHeart, 250);
+    </script>
+</body>
+</html>
